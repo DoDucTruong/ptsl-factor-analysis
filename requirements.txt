@@ -1,0 +1,8 @@
+# Đã chạy thử, cho cùng kết quả:
+#   Python 3.11: numpy 1.23.5, scipy 1.10.1, pandas 2.0.3
+#   Python 3.13: numpy 2.5.5, scipy 1.18.1, pandas 3.1.2
+numpy>=1.23.5
+scipy>=1.10.1
+pandas>=2.0.3
+# Chỉ cho 3 phép so sánh trong code/kiem_tra_cheo.py (không bắt buộc):
+# scikit-learn
